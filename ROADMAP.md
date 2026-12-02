@@ -44,8 +44,13 @@ example output.
 
 ## Week 5 — share and connect
 - [x] Day 28 — new repo [`zabbix-templates`](https://github.com/ihebooo/zabbix-templates): certificate expiry and PostgreSQL replication templates (YAML export) with README; CI imports both into a real Zabbix 7.0 server and checks the alerts fire
-- [ ] Day 29 — new repo `ansible-role-unbound-cache`: local DNS cache role (from runbook 07) with Molecule test in CI
-- [ ] Day 30 — profile README: pin the four tools, add "Tools I built" section, link each release
+- [x] Day 29 — new repo [`ansible-role-unbound-cache`](https://github.com/ihebooo/ansible-role-unbound-cache): local DNS cache role (from runbook 07); Molecule tests it on Rocky Linux 9, Debian 12 and Ubuntu 24.04 in CI
+- [x] Day 30 — profile README: "Tools I built" section with all six repos and a link to each release
+
+## Week 6 — polish and release
+- [x] Day 31 — `pg-health-report --format json` (or `-o report.json`) for scripts and dashboards; CI checks the JSON
+- [ ] Day 32 — `linux-db-tuning-check --sysctl`: write the suggested kernel settings as an `/etc/sysctl.d/` file to review and apply
+- [ ] Day 33 — releases: `v0.1.0` for `zabbix-templates` and `ansible-role-unbound-cache`, `v0.2.0` for `pg-health-report` and `linux-db-tuning-check`
 
 ## Every week — done by me, not automated
 These carry my name in public, so I write and post them myself:
