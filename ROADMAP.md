@@ -40,7 +40,7 @@ example output.
 - [x] Day 24 — add blackbox_exporter: HTTPS endpoint up + certificate expiry alerts
 - [x] Day 25 — add Alertmanager with an example route (email / webhook), alert rules validated with `promtool` in CI
 - [x] Day 26 — provisioned Grafana dashboards (Linux host + PostgreSQL) committed as JSON
-- [ ] Day 27 — README with screenshots and a "monitor your own server in 10 minutes" guide; tag `v0.1.0`
+- [x] Day 27 — README with screenshots (taken by CI) and a "monitor your own server in 10 minutes" guide; tag [`v0.1.0`](https://github.com/ihebooo/monitoring-in-a-box/releases/tag/v0.1.0)
 
 ## Week 5 — share and connect
 - [ ] Day 28 — new repo `zabbix-templates`: certificate expiry and PostgreSQL replication templates (YAML export) with README
