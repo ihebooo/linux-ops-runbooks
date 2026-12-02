@@ -43,7 +43,7 @@ example output.
 - [x] Day 27 — README with screenshots (taken by CI) and a "monitor your own server in 10 minutes" guide; tag [`v0.1.0`](https://github.com/ihebooo/monitoring-in-a-box/releases/tag/v0.1.0)
 
 ## Week 5 — share and connect
-- [ ] Day 28 — new repo `zabbix-templates`: certificate expiry and PostgreSQL replication templates (YAML export) with README
+- [x] Day 28 — new repo [`zabbix-templates`](https://github.com/ihebooo/zabbix-templates): certificate expiry and PostgreSQL replication templates (YAML export) with README; CI imports both into a real Zabbix 7.0 server and checks the alerts fire
 - [ ] Day 29 — new repo `ansible-role-unbound-cache`: local DNS cache role (from runbook 07) with Molecule test in CI
 - [ ] Day 30 — profile README: pin the four tools, add "Tools I built" section, link each release
 

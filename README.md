@@ -52,6 +52,7 @@ All scripts pass ShellCheck in CI.
 - [pg-health-report](https://github.com/ihebooo/pg-health-report) — one-script, read-only PostgreSQL health report (v0.1.0).
 - [linux-db-tuning-check](https://github.com/ihebooo/linux-db-tuning-check) — read-only check of Linux kernel/OS settings for a database host (v0.1.0).
 - [monitoring-in-a-box](https://github.com/ihebooo/monitoring-in-a-box) — Prometheus + node_exporter + Alertmanager + PostgreSQL and HTTPS exporters + Grafana in one Docker Compose file, alerts and dashboards tested in CI ([v0.1.0](https://github.com/ihebooo/monitoring-in-a-box/releases/tag/v0.1.0)).
+- [zabbix-templates](https://github.com/ihebooo/zabbix-templates) — Zabbix 7.0 templates for TLS certificate expiry and PostgreSQL replication (lag, standbys, inactive slots), imported into a real Zabbix server in CI.
 
 ## 🧪 Labs
 
