@@ -49,8 +49,8 @@ example output.
 
 ## Week 6 — polish and release
 - [x] Day 31 — `pg-health-report --format json` (or `-o report.json`) for scripts and dashboards; CI checks the JSON
-- [ ] Day 32 — `linux-db-tuning-check --sysctl`: write the suggested kernel settings as an `/etc/sysctl.d/` file to review and apply
-- [ ] Day 33 — releases: `v0.1.0` for `zabbix-templates` and `ansible-role-unbound-cache`, `v0.2.0` for `pg-health-report` and `linux-db-tuning-check`
+- [x] Day 32 — `linux-db-tuning-check --sysctl`: the suggested kernel settings as an `/etc/sysctl.d/` file to review and apply; CI loads it with `sysctl -p`
+- [x] Day 33 — releases: `v0.1.0` for [`zabbix-templates`](https://github.com/ihebooo/zabbix-templates/releases/tag/v0.1.0) and [`ansible-role-unbound-cache`](https://github.com/ihebooo/ansible-role-unbound-cache/releases/tag/v0.1.0), `v0.2.0` for [`pg-health-report`](https://github.com/ihebooo/pg-health-report/releases/tag/v0.2.0) and [`linux-db-tuning-check`](https://github.com/ihebooo/linux-db-tuning-check/releases/tag/v0.2.0)
 
 ## Every week — done by me, not automated
 These carry my name in public, so I write and post them myself:
