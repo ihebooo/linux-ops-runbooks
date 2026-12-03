@@ -53,9 +53,9 @@ example output.
 - [x] Day 33 — releases: `v0.1.0` for [`zabbix-templates`](https://github.com/ihebooo/zabbix-templates/releases/tag/v0.1.0) and [`ansible-role-unbound-cache`](https://github.com/ihebooo/ansible-role-unbound-cache/releases/tag/v0.1.0), `v0.2.0` for [`pg-health-report`](https://github.com/ihebooo/pg-health-report/releases/tag/v0.2.0) and [`linux-db-tuning-check`](https://github.com/ihebooo/linux-db-tuning-check/releases/tag/v0.2.0)
 
 ## Week 7 — `ansible-rhel-baseline`: a hardened RHEL-compatible server in one role
-- [ ] Day 34 — new repo `ansible-rhel-baseline`: role skeleton, MIT license, CI with yamllint + ansible-lint, Molecule on Rocky Linux 9 (empty converge passes)
-- [ ] Day 35 — SSH hardening: no root login, password login off by default (variable), allowed users; every change validated with `sshd -t` before the reload
-- [ ] Day 36 — admin users from a variable with their SSH keys; a sudoers drop-in validated with `visudo -cf`
+- [x] Day 34 — new repo [`ansible-rhel-baseline`](https://github.com/ihebooo/ansible-rhel-baseline): role skeleton, MIT license, CI with yamllint + ansible-lint, Molecule on Rocky Linux 9 (empty converge passes)
+- [x] Day 35 — SSH hardening: no root login, password login off by default (variable), allowed users; every change validated with `sshd -t` before the reload
+- [x] Day 36 — admin users from a variable with their SSH keys; a sudoers drop-in validated with `visudo -cf`; CI logs in over SSH with the key and runs sudo
 - [ ] Day 37 — firewalld (default zone, allowed services and ports from variables) and chrony time sync with your NTP servers
 - [ ] Day 38 — persistent journald with a size limit, auditd rules for logins, sudo and changes in `/etc`, optional `dnf-automatic` security updates
 - [ ] Day 39 — Molecule verify asserts every setting; idempotence test; matrix Rocky Linux 9 + AlmaLinux 9
