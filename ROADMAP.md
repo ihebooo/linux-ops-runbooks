@@ -52,6 +52,24 @@ example output.
 - [x] Day 32 — `linux-db-tuning-check --sysctl`: the suggested kernel settings as an `/etc/sysctl.d/` file to review and apply; CI loads it with `sysctl -p`
 - [x] Day 33 — releases: `v0.1.0` for [`zabbix-templates`](https://github.com/ihebooo/zabbix-templates/releases/tag/v0.1.0) and [`ansible-role-unbound-cache`](https://github.com/ihebooo/ansible-role-unbound-cache/releases/tag/v0.1.0), `v0.2.0` for [`pg-health-report`](https://github.com/ihebooo/pg-health-report/releases/tag/v0.2.0) and [`linux-db-tuning-check`](https://github.com/ihebooo/linux-db-tuning-check/releases/tag/v0.2.0)
 
+## Week 7 — `ansible-rhel-baseline`: a hardened RHEL-compatible server in one role
+- [ ] Day 34 — new repo `ansible-rhel-baseline`: role skeleton, MIT license, CI with yamllint + ansible-lint, Molecule on Rocky Linux 9 (empty converge passes)
+- [ ] Day 35 — SSH hardening: no root login, password login off by default (variable), allowed users; every change validated with `sshd -t` before the reload
+- [ ] Day 36 — admin users from a variable with their SSH keys; a sudoers drop-in validated with `visudo -cf`
+- [ ] Day 37 — firewalld (default zone, allowed services and ports from variables) and chrony time sync with your NTP servers
+- [ ] Day 38 — persistent journald with a size limit, auditd rules for logins, sudo and changes in `/etc`, optional `dnf-automatic` security updates
+- [ ] Day 39 — Molecule verify asserts every setting; idempotence test; matrix Rocky Linux 9 + AlmaLinux 9
+- [ ] Day 40 — README (every variable, what it changes and why), CHANGELOG, tag `v0.1.0`
+
+## Week 8 — `rhcsa-notes`: my RHCSA preparation, in public
+- [ ] Day 41 — new repo `rhcsa-notes`: one folder per exam objective, CC BY 4.0 license, markdownlint CI, README with the study plan
+- [ ] Day 42 — storage: partitions, LVM create/extend, XFS, swap, `/etc/fstab` with UUIDs; commands + 5 exercises with solutions
+- [ ] Day 43 — users, groups, permissions, ACLs, SELinux contexts, booleans and ports; exercises with solutions
+- [ ] Day 44 — systemd services and targets, journald, scheduling with cron, `at` and timers; boot into rescue / reset the root password
+- [ ] Day 45 — networking with `nmcli`, hostname, firewalld, SSH keys; containers with rootless Podman run as a systemd service
+- [ ] Day 46 — practice exam: 15 tasks + `check.sh` that verifies the answers on a lab VM (tested in CI in a Rocky Linux container where possible)
+- [ ] Day 47 — profile README: add `ansible-rhel-baseline` and `rhcsa-notes` to "Tools I built", update "Next"
+
 ## Every week — done by me, not automated
 These carry my name in public, so I write and post them myself:
 - one article (LinkedIn / dev.to): e.g. the DNS/SNAT case study, "a PostgreSQL health check in one script"
