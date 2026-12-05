@@ -56,7 +56,7 @@ example output.
 - [x] Day 34 — new repo [`ansible-rhel-baseline`](https://github.com/ihebooo/ansible-rhel-baseline): role skeleton, MIT license, CI with yamllint + ansible-lint, Molecule on Rocky Linux 9 (empty converge passes)
 - [x] Day 35 — SSH hardening: no root login, password login off by default (variable), allowed users; every change validated with `sshd -t` before the reload
 - [x] Day 36 — admin users from a variable with their SSH keys; a sudoers drop-in validated with `visudo -cf`; CI logs in over SSH with the key and runs sudo
-- [ ] Day 37 — firewalld (default zone, allowed services and ports from variables) and chrony time sync with your NTP servers
+- [x] Day 37 — firewalld (default zone, allowed services and ports from variables) and chrony time sync with your NTP servers
 - [ ] Day 38 — persistent journald with a size limit, auditd rules for logins, sudo and changes in `/etc`, optional `dnf-automatic` security updates
 - [ ] Day 39 — Molecule verify asserts every setting; idempotence test; matrix Rocky Linux 9 + AlmaLinux 9
 - [ ] Day 40 — README (every variable, what it changes and why), CHANGELOG, tag `v0.1.0`
