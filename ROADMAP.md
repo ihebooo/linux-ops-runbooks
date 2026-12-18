@@ -62,7 +62,7 @@ example output.
 - [x] Day 40 — README (every variable, what it changes and why), CHANGELOG, tag [`v0.1.0`](https://github.com/ihebooo/ansible-rhel-baseline/releases/tag/v0.1.0)
 
 ## Week 8 — `rhcsa-notes`: my RHCSA preparation, in public
-- [ ] Day 41 — new repo `rhcsa-notes`: one folder per exam objective, CC BY 4.0 license, markdownlint CI, README with the study plan
+- [x] Day 41 — new repo [`rhcsa-notes`](https://github.com/ihebooo/rhcsa-notes): one folder per exam objective, CC BY 4.0 license, markdownlint CI, README with the study plan
 - [ ] Day 42 — storage: partitions, LVM create/extend, XFS, swap, `/etc/fstab` with UUIDs; commands + 5 exercises with solutions
 - [ ] Day 43 — users, groups, permissions, ACLs, SELinux contexts, booleans and ports; exercises with solutions
 - [ ] Day 44 — systemd services and targets, journald, scheduling with cron, `at` and timers; boot into rescue / reset the root password
