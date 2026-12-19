@@ -63,7 +63,7 @@ example output.
 
 ## Week 8 — `rhcsa-notes`: my RHCSA preparation, in public
 - [x] Day 41 — new repo [`rhcsa-notes`](https://github.com/ihebooo/rhcsa-notes): one folder per exam objective, CC BY 4.0 license, markdownlint CI, README with the study plan
-- [ ] Day 42 — storage: partitions, LVM create/extend, XFS, swap, `/etc/fstab` with UUIDs; commands + 5 exercises with solutions
+- [x] Day 42 — storage: partitions, LVM create/extend, XFS, swap, `/etc/fstab` with UUIDs; [commands + 5 exercises with solutions](https://github.com/ihebooo/rhcsa-notes/blob/main/04-local-storage/README.md)
 - [ ] Day 43 — users, groups, permissions, ACLs, SELinux contexts, booleans and ports; exercises with solutions
 - [ ] Day 44 — systemd services and targets, journald, scheduling with cron, `at` and timers; boot into rescue / reset the root password
 - [ ] Day 45 — networking with `nmcli`, hostname, firewalld, SSH keys; containers with rootless Podman run as a systemd service
