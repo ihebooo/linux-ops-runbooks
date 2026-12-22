@@ -66,7 +66,7 @@ example output.
 - [x] Day 42 — storage: partitions, LVM create/extend, XFS, swap, `/etc/fstab` with UUIDs; [commands + 5 exercises with solutions](https://github.com/ihebooo/rhcsa-notes/blob/main/04-local-storage/README.md)
 - [x] Day 43 — users, groups, permissions, ACLs, SELinux contexts, booleans and ports; exercises with solutions ([users + ACLs](https://github.com/ihebooo/rhcsa-notes/blob/main/08-users-groups/README.md), [SELinux](https://github.com/ihebooo/rhcsa-notes/blob/main/09-security/README.md))
 - [x] Day 44 — systemd services and targets, journald, scheduling with cron, `at` and timers; boot into rescue / reset the root password ([running systems](https://github.com/ihebooo/rhcsa-notes/blob/main/03-running-systems/README.md), [scheduling + services](https://github.com/ihebooo/rhcsa-notes/blob/main/06-deploy-maintain/README.md))
-- [ ] Day 45 — networking with `nmcli`, hostname, firewalld, SSH keys; containers with rootless Podman run as a systemd service
+- [x] Day 45 — networking with `nmcli`, hostname, firewalld, SSH keys; containers with rootless Podman run as a systemd service; exercises with solutions ([networking](https://github.com/ihebooo/rhcsa-notes/blob/main/07-networking/README.md), [firewalld + SSH](https://github.com/ihebooo/rhcsa-notes/blob/main/09-security/README.md), [containers](https://github.com/ihebooo/rhcsa-notes/blob/main/10-containers/README.md))
 - [ ] Day 46 — practice exam: 15 tasks + `check.sh` that verifies the answers on a lab VM (tested in CI in a Rocky Linux container where possible)
 - [ ] Day 47 — profile README: add `ansible-rhel-baseline` and `rhcsa-notes` to "Tools I built", update "Next"
 
