@@ -49,10 +49,13 @@ git clone https://github.com/ihebooo/linux-ops-runbooks.git && cd linux-ops-runb
 All scripts pass ShellCheck in CI.
 
 **Related tools:**
-- [pg-health-report](https://github.com/ihebooo/pg-health-report) — one-script, read-only PostgreSQL health report (v0.1.0).
-- [linux-db-tuning-check](https://github.com/ihebooo/linux-db-tuning-check) — read-only check of Linux kernel/OS settings for a database host (v0.1.0).
+- [pg-health-report](https://github.com/ihebooo/pg-health-report) — one-script, read-only PostgreSQL health report ([v0.2.0](https://github.com/ihebooo/pg-health-report/releases/tag/v0.2.0)).
+- [linux-db-tuning-check](https://github.com/ihebooo/linux-db-tuning-check) — read-only check of Linux kernel/OS settings for a database host ([v0.2.0](https://github.com/ihebooo/linux-db-tuning-check/releases/tag/v0.2.0)).
 - [monitoring-in-a-box](https://github.com/ihebooo/monitoring-in-a-box) — Prometheus + node_exporter + Alertmanager + PostgreSQL and HTTPS exporters + Grafana in one Docker Compose file, alerts and dashboards tested in CI ([v0.1.0](https://github.com/ihebooo/monitoring-in-a-box/releases/tag/v0.1.0)).
-- [zabbix-templates](https://github.com/ihebooo/zabbix-templates) — Zabbix 7.0 templates for TLS certificate expiry and PostgreSQL replication (lag, standbys, inactive slots), imported into a real Zabbix server in CI.
+- [zabbix-templates](https://github.com/ihebooo/zabbix-templates) — Zabbix 7.0 templates for TLS certificate expiry and PostgreSQL replication (lag, standbys, inactive slots), imported into a real Zabbix server in CI ([v0.1.0](https://github.com/ihebooo/zabbix-templates/releases/tag/v0.1.0)).
+- [ansible-role-unbound-cache](https://github.com/ihebooo/ansible-role-unbound-cache) — Ansible role for the local DNS cache from [runbook 07](runbooks/07-dns-local-cache-unbound.md) ([v0.1.0](https://github.com/ihebooo/ansible-role-unbound-cache/releases/tag/v0.1.0)).
+- [ansible-rhel-baseline](https://github.com/ihebooo/ansible-rhel-baseline) — Ansible role: hardened baseline for a new RHEL-compatible server ([v0.1.0](https://github.com/ihebooo/ansible-rhel-baseline/releases/tag/v0.1.0)).
+- [rhcsa-notes](https://github.com/ihebooo/rhcsa-notes) — my RHCSA preparation: notes, exercises with solutions and a practice exam.
 
 ## 🧪 Labs
 
